@@ -99,6 +99,11 @@ cd .agents/skills
 zip -r ../../dist/bili-hardcore-skill-0.2.0.zip bili-hardcore
 ```
 
+GitHub Actions：
+
+- `.github/workflows/ci.yml`：Python 3.10 / 3.12 / 3.13 / 3.14 测试
+- `.github/workflows/release.yml`：推送 `v*` tag 时构建 wheel/sdist、Agent Skill 压缩包和 macOS / Linux / Windows 可执行文件
+
 
 ## 测试
 
